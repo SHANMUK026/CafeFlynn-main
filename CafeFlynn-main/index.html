@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Flynn | Cozy Cafe & Casual Dining in Hyderabad</title>
+    <meta name="description" content="Experience the best coffee and casual dining at Cafe Flynn, Nanakramguda, Hyderabad. A women-owned, kid-friendly space with cozy vibes and delicious food.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header class="header-premium">
+        <nav class="container nav-content-premium">
+            <!-- Left: Logo -->
+            <div class="header-left">
+                <a href="index.html" class="logo serif">Cafe <span>Flynn</span></a>
+            </div>
+
+            <!-- Center: Navigation Links -->
+            <div class="header-center">
+                <ul class="nav-links-premium">
+                    <li><a href="index.html#about" class="nav-link">Our Story</a></li>
+                    <li><a href="index.html#menu" class="nav-link">Menu</a></li>
+                    <li><a href="index.html#gallery" class="nav-link">Atmosphere</a></li>
+                </ul>
+                <div class="nav-actions-mobile">
+                    <a href="tel:+914023456789" class="btn-outline-nav">Call Us</a>
+                    <a href="reservation.html" class="btn-filled-nav">Reserve a Table</a>
+                </div>
+            </div>
+
+            <!-- Right: Action Buttons -->
+            <div class="header-right">
+                <div class="nav-actions-premium">
+                    <a href="tel:+914023456789" class="btn-outline-nav">Call Us</a>
+                    <a href="reservation.html" class="btn-filled-nav">Reserve a Table</a>
+                </div>
+                <!-- Premium Mobile Toggle -->
+                <button class="menu-toggle-premium" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-premium">
+            <div class="hero-visual">
+                <div class="hero-bg-zoom" style="background-image: url('assets/storefront.png'); background-repeat: no-repeat; background-size: cover;"></div>
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content-editorial">
+                    <div class="hero-trust-row reveal">
+                        <span class="trust-marker">4.6★ Rating</span>
+                        <span class="trust-divider"></span>
+                        <span class="trust-marker">Women-Owned</span>
+                        <span class="trust-divider"></span>
+                        <span class="trust-marker">Specialty Coffee</span>
+                        <span class="trust-divider"></span>
+                        <span class="trust-marker">Family Friendly</span>
+                    </div>
+                    <h1 class="reveal delay-100">A Boutique Social <br><span class="serif">Dining Experience</span></h1>
+                    <p class="reveal delay-200">Experience the perfect blend of specialty coffee craftsmanship and globally inspired continental flavors in the heart of Hyderabad.</p>
+                    <div class="hero-actions reveal delay-300">
+                        <a href="reservation.html" class="btn-filled-nav">Pick Your Table</a>
+                        <a href="#menu" class="btn-outline-nav white">Explore Menu</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-prompt">
+                <span class="scroll-text">Scroll to explore</span>
+                <span class="scroll-line"></span>
+            </div>
+        </section>
+
+        <!-- Premium Trust Ribbon -->
+        <div class="trust-ribbon-container">
+            <div class="container">
+                <div class="trust-ribbon-premium reveal-stagger">
+                    <!-- Rating Metric -->
+                    <div class="ribbon-item">
+                        <div class="ribbon-icon rating-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <div class="ribbon-text">
+                            <span class="metric-value serif"><span class="count-target" data-target="4.6">0</span></span>
+                            <span class="metric-label">Guest Rating</span>
+                        </div>
+                    </div>
+
+                    <!-- Cost Metric -->
+                    <div class="ribbon-item">
+                        <div class="ribbon-icon cost-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                        </div>
+                        <div class="ribbon-text">
+                            <span class="metric-value serif">₹<span class="count-target" data-target="500">0</span></span>
+                            <span class="metric-label">Avg for Two</span>
+                        </div>
+                    </div>
+
+                    <!-- Location Metric -->
+                    <div class="ribbon-item">
+                        <div class="ribbon-icon location-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div class="ribbon-text">
+                            <span class="metric-value serif">Khajaguda</span>
+                            <span class="metric-label">Financial District</span>
+                        </div>
+                    </div>
+
+                    <!-- Verified Metric -->
+                    <div class="ribbon-item">
+                        <div class="ribbon-icon verified-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        </div>
+                        <div class="ribbon-text">
+                            <span class="metric-value serif">Verified</span>
+                            <span class="metric-label">Boutique Cafe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Editorial About Section -->
+        <section id="about" class="editorial-about">
+            <div class="container about-container">
+                <div class="row editorial-row">
+                    <div class="col editorial-text reveal-left">
+                        <div class="section-label">Our Story</div>
+                        <h2 class="serif">A Boutique Sanctuary <br>for the Soul</h2>
+                        <p>Cafe Flynn began with a simple yet profound vision: to create a second home for the community of Hyderabad. Nestled in the heart of Nanakramguda, we are a women-owned sanctuary where the precision of specialty coffee meets the warmth of genuine hospitality.</p>
+                        <p>Our space is an invitation to slow down. Whether you're drawn by the ritual of a manual pour-over or the comfort of a globally inspired brunch, every detail is designed to foster connection, creativity, and conversation.</p>
+                        <p>From our curated library of books to our breezy al-fresco seating, we've crafted an atmosphere that is as much about the experience as it is about the excellence in our cups.</p>
+                        <div class="editorial-highlights">
+                            <div class="highlight-item">
+                                <span class="highlight-num serif">01.</span>
+                                <span class="highlight-text">Specialty Sourcing</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-num serif">02.</span>
+                                <span class="highlight-text">Manual Brewing Art</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-num serif">03.</span>
+                                <span class="highlight-text">Boutique Ambience</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col editorial-visual reveal-right">
+                        <div class="layered-images">
+                            <img src="assets/interior.png" alt="Cafe Flynn Interior" class="img-main">
+                            <img src="assets/coffee.png" alt="Manual Brewing Art" class="img-accent">
+                            <div class="texture-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Refined Menu Section -->
+        <section id="menu" class="menu-premium">
+            <div class="container menu-container">
+                <div class="section-header-editorial reveal">
+                    <div class="section-label">Our Offerings</div>
+                    <h2 class="serif">The Flynn Menu</h2>
+                    <p>A curated symphony of specialty brews and globally inspired comfort food, prepared with precision and passion.</p>
+                </div>
+
+                <div class="menu-tab-navigation reveal">
+                    <button class="menu-tab-btn active" data-target="coffee-brews">Coffee & Brews</button>
+                    <button class="menu-tab-btn" data-target="breakfast-plates">Breakfast & Plates</button>
+                    <button class="menu-tab-btn" data-target="bites-salads">Quick Bites & Salads</button>
+                    <button class="menu-tab-btn" data-target="hearty-meals">Hearty Meals</button>
+                </div>
+
+                <div class="menu-display" id="menu-grid">
+                    <!-- Coffee & Brews -->
+                    <div class="menu-pane active" id="coffee-brews">
+                        <div class="menu-editorial-grid">
+                            <div class="menu-column">
+                                <div class="menu-group">
+                                    <h3 class="serif">Espresso Based Black</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>Espresso</span> <span class="dots"></span> <span class="price">₹189</span></div>
+                                        <div class="menu-row"><span>Americano</span> <span class="dots"></span> <span class="price">₹199</span></div>
+                                        <div class="menu-row"><span>Long Black</span> <span class="dots"></span> <span class="price">₹199</span></div>
+                                        <div class="menu-row"><span>Espresso Con Panna</span> <span class="dots"></span> <span class="price">₹199</span></div>
+                                        <div class="menu-row"><span>Macchiato</span> <span class="dots"></span> <span class="price">₹199</span></div>
+                                        <div class="menu-row"><span>Traditional Affogato</span> <span class="dots"></span> <span class="price">₹269</span></div>
+                                    </div>
+                                </div>
+                                <div class="menu-group">
+                                    <h3 class="serif">Espresso Based Milk</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>Cappuccino</span> <span class="dots"></span> <span class="price">₹229 / ₹279</span></div>
+                                        <div class="menu-row"><span>Café Mocha</span> <span class="dots"></span> <span class="price">₹279</span></div>
+                                        <div class="menu-row"><span>Café Latte</span> <span class="dots"></span> <span class="price">₹259 / ₹289</span></div>
+                                        <div class="menu-row"><span>Flat White</span> <span class="dots"></span> <span class="price">₹229</span></div>
+                                        <div class="menu-row"><span>Biscoff Latte</span> <span class="dots"></span> <span class="price">₹289</span></div>
+                                        <div class="menu-row"><span>Choco Nut Latte</span> <span class="dots"></span> <span class="price">₹289</span></div>
+                                        <div class="menu-row"><span>Vietnamese Egg Coffee (Hot)</span> <span class="dots"></span> <span class="price">₹289</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="menu-column">
+                                <div class="menu-group">
+                                    <h3 class="serif">Cold Brew & Iced</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>Apple Cold Brew</span> <span class="dots"></span> <span class="price">₹319</span></div>
+                                        <div class="menu-row"><span>Coconut Cold Brew</span> <span class="dots"></span> <span class="price">₹319</span></div>
+                                        <div class="menu-row"><span>Guava Coffee</span> <span class="dots"></span> <span class="price">₹249</span></div>
+                                        <div class="menu-row"><span>Iced Americano</span> <span class="dots"></span> <span class="price">₹209</span></div>
+                                        <div class="menu-row"><span>Salted Caramel Latte</span> <span class="dots"></span> <span class="price">₹289</span></div>
+                                        <div class="menu-row"><span>Vietnamese Iced Coffee</span> <span class="dots"></span> <span class="price">₹289</span></div>
+                                        <div class="menu-row"><span>Matcha Iced Latte</span> <span class="dots"></span> <span class="price">₹289</span></div>
+                                    </div>
+                                </div>
+                                <div class="menu-group">
+                                    <h3 class="serif">Manual Brews</h3>
+                                    <p class="method-label">Aeropress | Pour Over | French Press | Syphon</p>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>House Blend</span> <span class="dots"></span> <span class="price">₹259</span></div>
+                                        <div class="menu-row"><span>Monsoon Malabar</span> <span class="dots"></span> <span class="price">₹289</span></div>
+                                        <div class="menu-row"><span>Vegan Latte</span> <span class="dots"></span> <span class="price">₹259</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Breakfast & Plates -->
+                    <div class="menu-pane" id="breakfast-plates">
+                        <div class="menu-editorial-grid">
+                            <div class="menu-column">
+                                <div class="menu-group">
+                                    <h3 class="serif">All Day Breakfast</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>Belgian Waffles</span> <span class="dots"></span> <span class="price">₹319</span></div>
+                                        <div class="menu-row"><span>Classic Pancakes</span> <span class="dots"></span> <span class="price">₹319</span></div>
+                                        <div class="menu-row"><span>Custard French Toast</span> <span class="dots"></span> <span class="price">₹329</span></div>
+                                        <div class="menu-row"><span>English Breakfast</span> <span class="dots"></span> <span class="price">₹399</span></div>
+                                        <div class="menu-row"><span>Toasted Bagel</span> <span class="dots"></span> <span class="price">₹329</span></div>
+                                        <div class="menu-row"><span>Kheema Ghotala</span> <span class="dots"></span> <span class="price">₹429</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="menu-column">
+                                <div class="menu-group">
+                                    <h3 class="serif">Artisan Toasts & Sandwiches</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>Truffle Mushroom</span> <span class="dots"></span> <span class="price">₹399</span></div>
+                                        <div class="menu-row"><span>Tomato Burrata</span> <span class="dots"></span> <span class="price">₹399</span></div>
+                                        <div class="menu-row"><span>Thai Chicken Sourdough</span> <span class="dots"></span> <span class="price">₹429</span></div>
+                                        <div class="menu-row"><span>Club Sandwich</span> <span class="dots"></span> <span class="price">₹449</span></div>
+                                        <div class="menu-row"><span>Gourmet Grilled Cheese</span> <span class="dots"></span> <span class="price">₹499</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bites & Salads -->
+                    <div class="menu-pane" id="bites-salads">
+                        <div class="menu-editorial-grid">
+                            <div class="menu-column">
+                                <div class="menu-group">
+                                    <h3 class="serif">Quick Bites</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>House Fries</span> <span class="dots"></span> <span class="price">₹299</span></div>
+                                        <div class="menu-row"><span>Loaded Nachos</span> <span class="dots"></span> <span class="price">₹349</span></div>
+                                        <div class="menu-row"><span>Soft Tacos</span> <span class="dots"></span> <span class="price">₹349</span></div>
+                                        <div class="menu-row"><span>Crispy Wings</span> <span class="dots"></span> <span class="price">₹439</span></div>
+                                        <div class="menu-row"><span>Fish & Chips</span> <span class="dots"></span> <span class="price">₹469</span></div>
+                                        <div class="menu-row"><span>Garlic Bread</span> <span class="dots"></span> <span class="price">₹309</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="menu-column">
+                                <div class="menu-group">
+                                    <h3 class="serif">Salads & Soups</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>Caesar Salad</span> <span class="dots"></span> <span class="price">₹329</span></div>
+                                        <div class="menu-row"><span>Greek Salad</span> <span class="dots"></span> <span class="price">₹329</span></div>
+                                        <div class="menu-row"><span>Burrata Salad</span> <span class="dots"></span> <span class="price">₹399</span></div>
+                                        <div class="menu-row"><span>Lentil Soup</span> <span class="dots"></span> <span class="price">₹349</span></div>
+                                        <div class="menu-row"><span>Pumpkin Soup</span> <span class="dots"></span> <span class="price">₹349</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hearty Meals -->
+                    <div class="menu-pane" id="hearty-meals">
+                        <div class="menu-editorial-grid">
+                            <div class="menu-column">
+                                <div class="menu-group">
+                                    <h3 class="serif">Bowls & Burgers</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>Chicken N Cheese Burger</span> <span class="dots"></span> <span class="price">₹489</span></div>
+                                        <div class="menu-row"><span>Pulled Lamb Gourmet</span> <span class="dots"></span> <span class="price">₹539</span></div>
+                                        <div class="menu-row"><span>Flynn Veg Burger</span> <span class="dots"></span> <span class="price">₹409</span></div>
+                                        <div class="menu-row"><span>Greek Chicken Bowl</span> <span class="dots"></span> <span class="price">₹489</span></div>
+                                        <div class="menu-row"><span>Falafel & Hummus Bowl</span> <span class="dots"></span> <span class="price">₹499</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="menu-column">
+                                <div class="menu-group">
+                                    <h3 class="serif">Pasta & Pizza</h3>
+                                    <div class="menu-list">
+                                        <div class="menu-row"><span>Pesta / Alfredo Pasta</span> <span class="dots"></span> <span class="price">₹469</span></div>
+                                        <div class="menu-row"><span>Cannelloni</span> <span class="dots"></span> <span class="price">₹469</span></div>
+                                        <div class="menu-row"><span>Margherita Pizza</span> <span class="dots"></span> <span class="price">₹539</span></div>
+                                        <div class="menu-row"><span>Chicken Pepperoni Pizza</span> <span class="dots"></span> <span class="price">₹699</span></div>
+                                        <div class="menu-row"><span>Bolognese Pizza</span> <span class="dots"></span> <span class="price">₹729</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minimalist Amenities Strip -->
+        <section id="features" class="amenities-strip reveal">
+            <div class="container">
+                <div class="strip-grid reveal-stagger">
+                    <div class="strip-item">
+                        <span class="strip-icon">🅿️</span>
+                        <div class="strip-text">
+                            <h4>Free Parking</h4>
+                            <p>Seamless arrival for every guest.</p>
+                        </div>
+                    </div>
+                    <div class="strip-item">
+                        <span class="strip-icon">🛹</span>
+                        <div class="strip-text">
+                            <h4>Step-Free</h4>
+                            <p>Fully accessible boutique space.</p>
+                        </div>
+                    </div>
+                    <div class="strip-item">
+                        <span class="strip-icon">🌿</span>
+                        <div class="strip-text">
+                            <h4>Terrace Vibe</h4>
+                            <p>Breezy al-fresco seating.</p>
+                        </div>
+                    </div>
+                    <div class="strip-item">
+                        <span class="strip-icon">🎲</span>
+                        <div class="strip-text">
+                            <h4>Games & Books</h4>
+                            <p>A curated ritual of relaxation.</p>
+                        </div>
+                    </div>
+                    <div class="strip-item">
+                        <span class="strip-icon">💻</span>
+                        <div class="strip-text">
+                            <h4>Work Ready</h4>
+                            <p>High-speed connectivity.</p>
+                        </div>
+                    </div>
+                    <div class="strip-item">
+                        <span class="strip-icon">🚚</span>
+                        <div class="strip-text">
+                            <h4>Delivery</h4>
+                            <p>Cafe Flynn at your doorstep.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Editorial Testimonials -->
+        <section id="testimonials" class="testimonials-premium">
+            <div class="container container-narrow">
+                <div class="section-label text-center">Guest Experiences</div>
+                <div class="editorial-quotes">
+                    <div class="quote-item reveal">
+                        <span class="quote-mark serif">"</span>
+                        <p class="quote-text serif">The attention to detail here is unmatched. From the syphon brew to the way the sunlight hits the wood—it's the perfect sanctuary for a slow Sunday.</p>
+                        <div class="quote-author">— Sarah M., Specialty Coffee Enthusiast</div>
+                    </div>
+                    <div class="quote-item reveal">
+                        <span class="quote-mark serif">"</span>
+                        <p class="quote-text serif">A true gem in Hyderabad. The women-owned vibe is so welcoming, and the Thai Chicken Sourdough is simply a masterpiece.</p>
+                        <div class="quote-author">— Rohan K., Weekend Regular</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atmosphere Gallery (Masonry) -->
+        <section id="gallery" class="atmosphere-gallery">
+            <div class="container-wide">
+                <div class="section-header-editorial reveal">
+                    <div class="section-label">Atmosphere</div>
+                    <h2 class="serif">Capturing the Moment</h2>
+                </div>
+                <div class="masonry-grid reveal">
+                    <div class="masonry-item item-large">
+                        <img src="assets/interior.png" alt="Cafe Interior Atmosphere">
+                        <div class="item-overlay"><span>The Sanctuary</span></div>
+                    </div>
+                    <div class="masonry-item">
+                        <img src="assets/coffee.png" alt="Symphony of Coffee">
+                        <div class="item-overlay"><span>Liquid Art</span></div>
+                    </div>
+                    <div class="masonry-item">
+                        <img src="assets/burger.png" alt="Gourmet Dining">
+                        <div class="item-overlay"><span>Gourmet Craft</span></div>
+                    </div>
+                    <div class="masonry-item item-tall">
+                        <img src="assets/waffles_real.png" alt="Sweet Rituals">
+                        <div class="item-overlay"><span>Morning Ritual</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- High-End CTA Section - Card Type -->
+        <section id="booking" class="cta-section reveal">
+            <div class="container">
+                <div class="cta-card">
+                    <div class="cta-content-editorial">
+                        <h2 class="serif">Experience the <br>Flynn Ritual</h2>
+                        <p>Join us for a slow afternoon of specialty coffee and globally inspired dining. Your sanctuary in the heart of Hyderabad awaits.</p>
+                        <div class="cta-actions">
+                            <a href="reservation.html" class="cta-btn primary">Reserve a Table</a>
+                            <a href="#menu" class="cta-btn secondary">Explore Menu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Premium Footer -->
+    <footer id="location" class="footer-premium">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2 class="serif">Cafe Flynn</h2>
+                    <p>A women-owned specialty cafe and boutique sanctuary in Hyderabad, dedicated to the art of coffee and conversation.</p>
+                    <div class="social-links-footer">
+                        <a href="https://www.instagram.com/cafeflynn/" class="social-icon" aria-label="Instagram" target="_blank">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Atmosphere</a></li>
+                        <li><a href="reservation.html">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Visit Us</h4>
+                    <a href="https://maps.app.goo.gl/KKzcojcjXW7a1owm9" target="_blank" class="location-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="location-icon">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>Nanakramguda / Khajaguda, Hyderabad</span>
+                    </a>
+                    <p class="footer-hours">Daily: 8:00 AM – 10:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cafe Flynn. Crafted with passion.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
